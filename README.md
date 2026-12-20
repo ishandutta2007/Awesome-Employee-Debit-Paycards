@@ -22,32 +22,17 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Gusto Debit Card](https://gusto.com/)**  
-  **Payroll-integrated debit card for employees.** Gusto's Contractor Only plan (**$35/month + $6/mo per contractor**) includes **Form 1099 creation and filing** and **global contractor payments in 120+ countries with no monthly per-contractor fee**—only service and FX fees per payment. Positioned for US businesses paying domestic contractors who want simple, predictable pricing with built-in card access.
-
-- **[Ramp](https://ramp.com/)**  
-  **Corporate card and spend management with a free tier.** **Free: $0/user/month** with unlimited cards, expense policy enforcement, and auto-receipt collection. **Plus: $15/user/month** adds AI-driven expense reviews and multi-entity support. **Eligibility**: U.S.-registered business with at least **$25,000 in a linked U.S. business bank account**. Best for finance teams wanting automated card controls without per-seat software fees.
-
-- **[Brex](https://www.brex.com/)**  
-  **AI-powered corporate card and spend platform.** **Essentials: $0/user/month** with global card acceptance and AI-powered custom rules. **Premium: $12/user/month** adds multiple expense policies and dynamic approval chains. **Capital One completed its acquisition of Brex on April 7, 2026**, so roadmap risk is part of the decision. Best for global teams wanting high limits.
-
-- **[Mercury](https://mercury.com/)**  
-  **Banking-first corporate cards with cashback.** **Mercury IO** combines unlimited **1.5% cashback** with employee cards, merchant restrictions, spending limits, and receipt policies. **No personal guarantee**; **$15,000 balance unlocking 30-day repayment terms and higher limits**. Best for early-stage startups wanting cards tied to banking.
-
-- **[DailyPay](https://www.dailypay.com/)**  
-  **Earned wage access platform.** Lets employees access earned wages before payday through employer-offered benefit programs. Positioned for hourly workers in hospitality, food service, and retail. Pricing is employer-paid; employees access wages at no cost.
-
-- **[Payactiv](https://payactiv.com/)**  
-  **Earned wage access and financial wellness platform.** Provides employees with salary advances based on accrued wages. Positioned for employers wanting to offer financial wellness benefits alongside payroll.
-
-- **[Branch](https://branchapp.com/)**  
-  **Earned wage access and workforce payments platform.** Combines on-demand pay with digital wallet and card capabilities. Positioned for hourly and gig workers needing immediate access to earnings.
-
-- **[Wisely by ADP](https://wiselypaybyadp.com/)**  
-  **Paycard and earned wage access from ADP.** Offers a debit card for payroll disbursement with optional early wage access. Positioned for employers already on ADP payroll wanting integrated card and EWA capabilities.
-
-- **[Highnote](https://highnote.com/)**  
-  **Modern card issuing platform with embedded money movement.** Supports **payroll, earned wage access (EWA), and tips** disbursement via **Push-to-Card (INT), RTP, and ACH**—INT delivers tip payouts and shift-end earnings to a worker's debit card **in minutes**. **Commercial prepaid card products** for business expenses and disbursements, **AP automation cards** for accounts payable, and **embedded device personalization** for wristbands. Best for platforms wanting card issuing infrastructure with built-in payroll/EWA use cases.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Wisely by ADP](https://wiselypaybyadp.com/)** | Paycard and earned wage access from ADP for payroll disbursement with optional early wage access. | **$0/month** for employees (no annual/overdraft/minimum balance fees); employer pricing bundled with ADP payroll (starts at ~$79/mo + $4/employee/mo for ADP RUN). | No standalone free trial; employees get free POS purchases, in-network ATMs, and mobile app access; employers can request an ADP demo. | **~$119B–$122B** market cap (ADP, 2026); **~$20.8B+** annual revenue |
+| **[Ramp](https://ramp.com/)** | Corporate card and spend management platform with automated receipt collection and expense policy enforcement. | **$0/user/month** (Free tier); **Ramp Plus** starts at **$15/user/month** + team platform fee. | Free forever: unlimited physical/virtual cards, 1.5% cashback, QuickBooks/Xero sync; lacks multi-entity, NetSuite/Sage Intacct, and advanced approvals. Requires $25k+ in a U.S. business bank account. | **$78B** valuation (late 2026); **$1.4B–$2B+** ARR |
+| **[Gusto Debit Card](https://gusto.com/)** | Payroll-integrated debit card for employees and contractors with Form 1099 filing and global payments. | **$49/month + $6/employee/month** (Simple plan); Contractor Only is **$35/month + $6/contractor/month**. | No permanent free tier or broad free trial; offers free account setup and occasional promotional base-fee discounts for the first few months. | **~$9.3B–$9.5B** valuation; **$1B+** annual revenue |
+| **[Mercury](https://mercury.com/)** | Banking-first corporate cards (Mercury IO) with 1.5% cashback, merchant restrictions, and spending limits. | **$0/month** (Mercury Standard); **Mercury Plus** starts at **~$29.90–$35/month**. | Free forever: unlimited team members, free ACH/domestic wires, debit & IO cards; no interest on checking, Mercury Treasury requires $250k+ balance, 3% non-USD card fee. | **$5.2B** valuation (May 2026 Series D); **$1B+** ARR |
+| **[Brex](https://www.brex.com/)** | AI-powered corporate card and spend platform with global card acceptance and travel/bill pay. | **$0/user/month** (Essentials); **Premium** starts at **$12/user/month**. | Free forever: 1 local card program, up to 2 legal entities (1 global), standard accounting integrations; lacks live budgets, dynamic approval chains, and multi-entity global support. | **$5.15B** acquisition price (acquired by Capital One, April 2026) |
+| **[DailyPay](https://www.dailypay.com/)** | Earned wage access (EWA) platform letting hourly workers access earned wages before payday. | **$0** for employer integration; **$0** for next-day ACH transfers for employees (**~$3.49** per instant transfer). | No SaaS free trial; once employer-integrated, employees get unlimited free next-day ACH transfers and earnings tracking at $0 cost. | **$1.75B** valuation (2024 primary); **$235M+** annual revenue |
+| **[Payactiv](https://payactiv.com/)** | Earned wage access and financial wellness platform providing salary advances based on accrued wages. | **$0** for employers to implement; **$1.99–$3.49** per instant transfer for employees (fee-free with Payactiv card/direct deposit). | No SaaS free trial; permanently free for employers, with free standard digital disbursement for employees using the Payactiv card. | **$500M+** valuation (Series C); **~$50M–$60M** est. annual revenue |
+| **[Branch](https://branchapp.com/)** | Workforce payments and EWA platform combining on-demand pay, cashless tipping, and digital wallet/card. | **$0** for workers (zero-fee checking & instant wage access); employer pricing is **$0** upfront with usage-based deployment fees. | No SaaS free trial; permanently free digital wallet, checking account, and instant earned wage access for W-2/1099 workers. | **~$138M** total funding (Series C; private valuation undisclosed) |
+| **[Highnote](https://highnote.com/)** | Modern card issuing platform with embedded money movement (Push-to-Card, RTP, ACH) for payroll, EWA, and tips. | **Custom enterprise pricing** (platform fees + volume-based transaction/interchange rates; no public flat tier). | Free developer sandbox with GraphQL API explorer to simulate card issuing, authorizations, and webhooks before signing a commercial contract. | **~$145M** total funding ($90M Series B, Jan 2025; private valuation undisclosed) |
 
 ## Open-Source GitHub Projects
 
