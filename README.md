@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employee-Debit-Paycards/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Debit-Paycards?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Debit-Paycards/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Debit-Paycards?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Debit-Paycards/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Employee-Debit-Paycards?style=flat-square&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -50,21 +50,21 @@ The global **Earned Wage Access (EWA)** market is estimated at **$9.1B–$12.6B 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   **Comprehensive open-source HR and payroll system.** Built on the Frappe Framework (Python/Vue), handling salary structures, income tax slabs, expense claims, and multi-level approval workflows that feed employee payroll disbursement.
 
-- **[Hafta (`highoncarbs/Hafta`)](https://github.com/highoncarbs/Hafta)** [![GitHub stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers)  
+- **[Hafta (`highoncarbs/Hafta`)](https://github.com/highoncarbs/Hafta)** [![GitHub_Stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers)  
   **Open-source payroll processing and attendance management.** Built with Python/Flask and Vue to streamline payroll calculations and employee payout workflows.
 
-- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   **API-first, regulation-driven payroll framework.** Written in C# for multi-tenant, multi-country payroll applications with low-code/no-code rule automation.
 
-- **[GhostPay-Lite (`RSN601KRI/GhostPay-Lite`)](https://github.com/RSN601KRI/GhostPay-Lite)** [![GitHub stars](https://img.shields.io/github/stars/RSN601KRI/GhostPay-Lite?style=social&color=white)](https://github.com/RSN601KRI/GhostPay-Lite/stargazers)  
+- **[GhostPay-Lite (`RSN601KRI/GhostPay-Lite`)](https://github.com/RSN601KRI/GhostPay-Lite)** [![GitHub_Stars](https://img.shields.io/github/stars/RSN601KRI/GhostPay-Lite?style=social&color=white)](https://github.com/RSN601KRI/GhostPay-Lite/stargazers)  
   **Microservice-based payment token API for virtual card issuance.** Supports single-use virtual card issuance (`POST /cards`), charge processing (`POST /charges`), JWT-based RBAC, live key rotation, and Prometheus/Grafana/OpenTelemetry observability.
 
-- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
+- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub_Stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
   **Open-source HR and payroll platform for Indian companies (AGPL-3.0).** Self-hostable on Supabase (Postgres 17 + OrioleDB) with statutory compliance (PF, ESI, TDS, PT, LWF), DPDP Act 2023 consent ledger, and bank advice exports.
 
 ### 📦 Additional Open-Source & PyPI Options
