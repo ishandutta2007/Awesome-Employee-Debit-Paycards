@@ -1,26 +1,40 @@
-# Awesome-Employee-Debit-Paycards
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Employee Debit and Paycards - Earned Wage Access, Payroll Disbursement, and Open-Source Card Issuance" width="100%" />
+</p>
 
-## Top Employee Debit & Paycard Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Debit-Paycards/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Debit-Paycards?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Debit-Paycards/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Employee-Debit-Paycards?style=flat-square&color=blue" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Earned Wage Access, Payroll Disbursement & Self-Hosted Prepaid Card Programs*  
-**Last updated: March 2026**
+# 💳 Awesome Employee Debit & Paycards
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Employee Debit & Paycards**. These tools help employers disburse wages, tips, and earned wage advances directly to workers' debit cards or digital wallets—covering everything from commercial earned wage access (EWA) platforms and corporate card programs to open-source prepaid card issuance infrastructure and blockchain-based work verification.
+**A Curated List of SaaS Platforms & Open-Source GitHub Projects for Employee Debit Cards, Paycards, Earned Wage Access (EWA), Payroll Disbursement & Self-Hosted Prepaid Card Programs.**  
+*Last updated: March 2026*
 
-**Examples** include Gusto Debit Card, Ramp, Brex, Mercury, DailyPay, Payactiv, Branch, Wisely by ADP, Highnote, and Kapture (the category leaders).
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Employee Debit & Paycards**. These tools help employers disburse wages, tips, and earned wage advances directly to workers' debit cards or digital wallets—covering everything from commercial earned wage access (EWA) platforms and corporate card programs to open-source prepaid card issuance infrastructure, HR/payroll engines, and blockchain-based work verification.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted card issuance infrastructure, open-source spend governance for agents, and community-driven payroll disbursement—ideal for fintechs and platforms seeking data sovereignty, avoiding per-card or per-transaction SaaS fees, and maintaining full control over card program logic. The open-source landscape is genuinely functional but bifurcated: **GhostPay-Lite** provides a microservice-based virtual card issuance API , **PayGraph** delivers spend governance for AI agents with virtual card minting , and **Kapture** demonstrates blockchain-verified work unlocking automated USDC payouts .
+**Open-source emphasis**: This section highlights major active projects for self-hosted card issuance infrastructure, open-source HR/payroll engines, spend governance for AI agents, and community-driven payroll disbursement—ideal for fintechs and platforms seeking data sovereignty, avoiding per-card or per-transaction SaaS fees, and maintaining full control over card program logic.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [🏢 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Earned Wage Access (EWA)** market is estimated at **$9.1B–$12.6B in 2026** (up from ~$7.8B–$9.7B in 2025), while the broader **prepaid and payroll card** market processes **$3.9 trillion** in annual transaction volume. The sector exhibits **medium-to-high concentration**: traditional paycard issuance is heavily consolidated around major payment networks (Visa/Mastercard) and payroll incumbents (like ADP), whereas EWA is led by a few well-funded platforms (DailyPay, Payactiv, Branch) alongside embedded corporate card giants (Ramp, Brex, Mercury) rather than a winner-take-all monopoly.
+
+## 🏢 SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -34,41 +48,57 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Branch](https://branchapp.com/)** | Workforce payments and EWA platform combining on-demand pay, cashless tipping, and digital wallet/card. | **$0** for workers (zero-fee checking & instant wage access); employer pricing is **$0** upfront with usage-based deployment fees. | No SaaS free trial; permanently free digital wallet, checking account, and instant earned wage access for W-2/1099 workers. | **~$138M** total funding (Series C; private valuation undisclosed) |
 | **[Highnote](https://highnote.com/)** | Modern card issuing platform with embedded money movement (Push-to-Card, RTP, ACH) for payroll, EWA, and tips. | **Custom enterprise pricing** (platform fees + volume-based transaction/interchange rates; no public flat tier). | Free developer sandbox with GraphQL API explorer to simulate card issuing, authorizations, and webhooks before signing a commercial contract. | **~$145M** total funding ($90M Series B, Jan 2025; private valuation undisclosed) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-- **[GhostPay-Lite](https://github.com/RSN601KRI/GhostPay-Lite)**  
-  **The most complete open-source microservice-based payment token API for virtual card issuance.** **Node.js/Python/Go/Java** (choose one), **Kubernetes**, **PostgreSQL** (cards & charges), **MongoDB/DynamoDB** (analytics), **Redis/Kong/Envoy** (rate limiting), **Vault/AWS Secrets Manager** (secrets). **Features**: single-use virtual card issuance (`POST /cards`), card status queries, charge processing (`POST /charges`), **JWT-based RBAC** (admin, merchant, user), **live key rotation**, **Prometheus/Grafana/OpenTelemetry observability**, **CI/CD with blue-green/canary deployment**, and **high availability** (≥2 replicas in 2 AZs). **Best for fintechs and platforms** wanting a production-grade virtual card issuance API with full control over the stack—not a payroll processor, but a card infrastructure foundation.
+Sorted by GitHub star count (descending):
 
-- **[PayGraph](https://pypi.org/project/paygraph/)**  
-  **The most complete open-source spend governance platform for AI agents with virtual card minting.** **MIT licensed**, Python. **AgentWallet** with **SpendPolicy** (max transaction, daily budget, allowed/blocked vendors, merchant category codes). **StripeCardGateway** mints **single-use virtual cards** per transaction (or reuses one card when `single_use=False`), with **human-in-the-loop approval** and **audit logging**. **StripeMPPGateway** issues scoped Shared Payment Tokens for Stripe machine payments; **x402_gateway** handles HTTP 402→sign→retry cycles on-chain. **Best for platforms deploying AI agents** that need enforceable spending limits on card payments—not a payroll card, but a governance layer for agent spending.
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  **Comprehensive open-source HR and payroll system.** Built on the Frappe Framework (Python/Vue), handling salary structures, income tax slabs, expense claims, and multi-level approval workflows that feed employee payroll disbursement.
 
-- **[Kapture (loggerheads)](https://pypi.org/project/loggerheads/)**  
-  **The most innovative open-source blockchain-verified work payment system.** **Employer locks full monthly salary in a Solana USDC vault**; each day the employee hits their work quota, that day's portion unlocks automatically. **Activity tracking** (screenshots, OCR, window monitoring), **biometric liveness detection**, and **Discord summaries**. **Commands**: `loggerheads balance`, `loggerheads withdraw`, `loggerheads submit`. **Best for DAOs and remote-first companies** wanting trustless work verification with automated USDC payouts—not a traditional paycard, but a blockchain-native alternative to earned wage access.
+- **[Hafta (`highoncarbs/Hafta`)](https://github.com/highoncarbs/Hafta)** [![GitHub stars](https://img.shields.io/github/stars/highoncarbs/Hafta?style=social&color=white)](https://github.com/highoncarbs/Hafta/stargazers)  
+  **Open-source payroll processing and attendance management.** Built with Python/Flask and Vue to streamline payroll calculations and employee payout workflows.
 
-- **[JantaHR](https://github.com/devag7/jantahr)**  
-  **The most complete open-source HR and payroll platform for Indian companies.** **AGPL-3.0**, self-hostable on **Supabase (Postgres 17 + OrioleDB)** with one command. **Payroll**: salary structures from CTC, loss of pay/proration, bonus, arrears, loans, TDS under old/new regimes, payslips. **Compliance**: **PF, ESI, TDS, professional tax, LWF, labour codes** calculated monthly; **EPF ECR, ESI, professional tax, bank advice, salary register, quarterly TDS extract** files ready for upload; compliance calendar with challan numbers. **DPDP Act 2023** consent ledger, data export/correction/erasure, breach register, field-level encryption for PAN/Aadhaar/bank numbers. **Cloud**: free for up to 20 employees, 14-day trial of all features. **Best for Indian SMBs** wanting a self-hosted payroll platform with statutory compliance—not a paycard issuer, but the payroll layer that feeds card disbursement.
+- **[PayrollEngine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+  **API-first, regulation-driven payroll framework.** Written in C# for multi-tenant, multi-country payroll applications with low-code/no-code rule automation.
 
-### Additional Strong Open-Source Options
+- **[GhostPay-Lite (`RSN601KRI/GhostPay-Lite`)](https://github.com/RSN601KRI/GhostPay-Lite)** [![GitHub stars](https://img.shields.io/github/stars/RSN601KRI/GhostPay-Lite?style=social&color=white)](https://github.com/RSN601KRI/GhostPay-Lite/stargazers)  
+  **Microservice-based payment token API for virtual card issuance.** Supports single-use virtual card issuance (`POST /cards`), charge processing (`POST /charges`), JWT-based RBAC, live key rotation, and Prometheus/Grafana/OpenTelemetry observability.
 
-- **zhuatech-expense** (ZhuaTech Community Source License) — **Java 21/Spring Boot 4/Vue 3 enterprise expense and reimbursement platform** with **expense policy engine** (receipt requirements, policy limits, duplicate fingerprint detection, line-item reductions), **corporate card reconciliation** (statement import, cardholder mapping, merchant/date/amount matching, personal spend netting), **payment release governance** (separation of duties, employee loan checks, dual approval), and **duplicate claim detection** via merchant/amount/date similarity. **⚠️ Not OSI-approved open source**—personal non-commercial use only. **Best for teams studying enterprise expense governance patterns**—not a paycard issuer, but a reference for card reconciliation and approval workflows.
-- **12Bucks** (MIT) — **Django finance and accounting app** with income/expense tracking, client invoicing, mileage tracking, and receipt uploads. **Best for freelancers** needing basic expense tracking—not a paycard platform.
+- **[JantaHR (`devag7/jantahr`)](https://github.com/devag7/jantahr)** [![GitHub stars](https://img.shields.io/github/stars/devag7/jantahr?style=social&color=white)](https://github.com/devag7/jantahr/stargazers)  
+  **Open-source HR and payroll platform for Indian companies (AGPL-3.0).** Self-hostable on Supabase (Postgres 17 + OrioleDB) with statutory compliance (PF, ESI, TDS, PT, LWF), DPDP Act 2023 consent ledger, and bank advice exports.
 
-**Frameworks for building custom systems**: Choose **GhostPay-Lite** for virtual card issuance infrastructure , **PayGraph** for AI agent spend governance with card minting , or **JantaHR** for payroll calculation and statutory compliance that feeds card disbursement . For blockchain-native work verification, **Kapture** demonstrates automated USDC unlocking based on verified work.
+### 📦 Additional Open-Source & PyPI Options
 
-## How to Contribute
+- **[PayGraph](https://pypi.org/project/paygraph/)** — **MIT-licensed Python spend governance platform for AI agents** with virtual card minting (`StripeCardGateway`), `SpendPolicy` limits, human-in-the-loop approval, and audit logging.
+- **[Kapture (`loggerheads`)](https://pypi.org/project/loggerheads/)** — **Blockchain-verified work payment system** locking monthly salary in a Solana USDC vault and unlocking daily quotas automatically.
+- **zhuatech-expense** (ZhuaTech Community Source License) — **Java 21/Spring Boot 4/Vue 3 enterprise expense and reimbursement platform** with corporate card reconciliation and payment release governance. *(Not OSI-approved open source; personal non-commercial use only.)*
+- **12Bucks** (MIT) — **Django finance and accounting app** with income/expense tracking, client invoicing, mileage tracking, and receipt uploads.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Debit-Paycards&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Debit-Paycards&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Employee Debit & Paycards**! If this curated list helped you evaluate payroll, earned wage access, or card-issuing infrastructure, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your team or fintech community
+- ☕ **[Buying me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Employee debit and paycard platforms handle sensitive employee PII, bank details, and wage data; enforce encryption at rest and in transit, least-privilege access, and compliance with applicable payroll and data protection regulations.
-- **Paycard issuance and payroll disbursement are regulated activities.** **Commercial platforms (Gusto, Ramp, Brex, DailyPay) provide the card rails and payroll integration**—no open-source project can replicate their banking partnerships or regulatory licenses. **Open-source projects handle the software layers**: virtual card issuance infrastructure (GhostPay-Lite ), AI agent spend governance (PayGraph ), blockchain-verified work payments (Kapture ), and payroll calculation (JantaHR ). **Validate whether you need a managed paycard provider (Gusto, DailyPay, Highnote), a self-hosted card issuance API (GhostPay-Lite), or a payroll calculation layer (JantaHR)** before committing.
+- **Paycard issuance and payroll disbursement are regulated activities.** Commercial platforms provide the card rails and banking partnerships, while open-source projects handle software layers such as virtual card APIs, spend governance, and payroll calculation.
 
 ---
 
